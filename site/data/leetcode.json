@@ -1,0 +1,1649 @@
+{
+ "ID-001": {
+  "status": "ok",
+  "solved": {
+   "easy": 0,
+   "medium": 0,
+   "hard": 0,
+   "total": 0
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 3136746,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 0,
+  "contest": null,
+  "recent": [],
+  "username": "student_01",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 0,
+  "gainDays": 7
+ },
+ "ID-002": {
+  "status": "ok",
+  "solved": {
+   "easy": 0,
+   "medium": 0,
+   "hard": 0,
+   "total": 0
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2171548,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 0,
+  "contest": null,
+  "recent": [],
+  "username": "student_02",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 0,
+  "gainDays": 7
+ },
+ "ID-003": {
+  "status": "ok",
+  "solved": {
+   "easy": 61,
+   "medium": 79,
+   "hard": 18,
+   "total": 158
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1369639,
+  "avatar": null,
+  "streak": 4,
+  "activeDays": 2,
+  "contest": {
+   "rating": 1389,
+   "attended": 8
+  },
+  "recent": [
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_03",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 22,
+  "gainDays": 7
+ },
+ "ID-004": {
+  "status": "ok",
+  "solved": {
+   "easy": 20,
+   "medium": 12,
+   "hard": 0,
+   "total": 32
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1693879,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 17,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_04",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 8,
+  "gainDays": 7
+ },
+ "ID-005": {
+  "status": "ok",
+  "solved": {
+   "easy": 22,
+   "medium": 15,
+   "hard": 3,
+   "total": 40
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 352906,
+  "avatar": null,
+  "streak": 10,
+  "activeDays": 51,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_05",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 20,
+  "gainDays": 7
+ },
+ "ID-006": {
+  "status": "ok",
+  "solved": {
+   "easy": 135,
+   "medium": 101,
+   "hard": 24,
+   "total": 260
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1487603,
+  "avatar": null,
+  "streak": 11,
+  "activeDays": 33,
+  "contest": {
+   "rating": 1587,
+   "attended": 9
+  },
+  "recent": [
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_06",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 7,
+  "gainDays": 7
+ },
+ "ID-007": {
+  "status": "ok",
+  "solved": {
+   "easy": 0,
+   "medium": 0,
+   "hard": 0,
+   "total": 0
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 852925,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 0,
+  "contest": null,
+  "recent": [],
+  "username": "student_07",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 0,
+  "gainDays": 7
+ },
+ "ID-008": {
+  "status": "ok",
+  "solved": {
+   "easy": 116,
+   "medium": 101,
+   "hard": 8,
+   "total": 225
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 3075022,
+  "avatar": null,
+  "streak": 8,
+  "activeDays": 69,
+  "contest": {
+   "rating": 1437,
+   "attended": 9
+  },
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_08",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 19,
+  "gainDays": 7
+ },
+ "ID-009": {
+  "status": "ok",
+  "solved": {
+   "easy": 48,
+   "medium": 68,
+   "hard": 6,
+   "total": 122
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2778502,
+  "avatar": null,
+  "streak": 8,
+  "activeDays": 1,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_09",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 14,
+  "gainDays": 7
+ },
+ "ID-010": {
+  "status": "ok",
+  "solved": {
+   "easy": 44,
+   "medium": 63,
+   "hard": 4,
+   "total": 111
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1000599,
+  "avatar": null,
+  "streak": 1,
+  "activeDays": 29,
+  "contest": {
+   "rating": 1652,
+   "attended": 10
+  },
+  "recent": [
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_10",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 11,
+  "gainDays": 7
+ },
+ "ID-011": {
+  "status": "not_found",
+  "fetchedAt": "2026-12-01T06:44:44.250Z"
+ },
+ "ID-012": {
+  "status": "ok",
+  "solved": {
+   "easy": 59,
+   "medium": 54,
+   "hard": 2,
+   "total": 115
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1470580,
+  "avatar": null,
+  "streak": 7,
+  "activeDays": 96,
+  "contest": {
+   "rating": 1661,
+   "attended": 7
+  },
+  "recent": [
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_12",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 19,
+  "gainDays": 7
+ },
+ "ID-014": {
+  "status": "ok",
+  "solved": {
+   "easy": 112,
+   "medium": 83,
+   "hard": 23,
+   "total": 218
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 585590,
+  "avatar": null,
+  "streak": 8,
+  "activeDays": 60,
+  "contest": {
+   "rating": 1559,
+   "attended": 1
+  },
+  "recent": [
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_14",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 2,
+  "gainDays": 7
+ },
+ "ID-015": {
+  "status": "ok",
+  "solved": {
+   "easy": 44,
+   "medium": 29,
+   "hard": 4,
+   "total": 77
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 969428,
+  "avatar": null,
+  "streak": 5,
+  "activeDays": 44,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_15",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 18,
+  "gainDays": 7
+ },
+ "ID-016": {
+  "status": "ok",
+  "solved": {
+   "easy": 2,
+   "medium": 2,
+   "hard": 0,
+   "total": 4
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 973339,
+  "avatar": null,
+  "streak": 10,
+  "activeDays": 31,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795848284
+   }
+  ],
+  "username": "student_16",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 0,
+  "gainDays": 7
+ },
+ "ID-017": {
+  "status": "ok",
+  "solved": {
+   "easy": 135,
+   "medium": 79,
+   "hard": 28,
+   "total": 242
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 694215,
+  "avatar": null,
+  "streak": 1,
+  "activeDays": 32,
+  "contest": {
+   "rating": 1713,
+   "attended": 3
+  },
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_17",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 17,
+  "gainDays": 7
+ },
+ "ID-018": {
+  "status": "ok",
+  "solved": {
+   "easy": 87,
+   "medium": 63,
+   "hard": 11,
+   "total": 161
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2345214,
+  "avatar": null,
+  "streak": 4,
+  "activeDays": 74,
+  "contest": {
+   "rating": 1577,
+   "attended": 8
+  },
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_18",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 20,
+  "gainDays": 7
+ },
+ "ID-019": {
+  "status": "ok",
+  "solved": {
+   "easy": 36,
+   "medium": 27,
+   "hard": 7,
+   "total": 70
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2329905,
+  "avatar": null,
+  "streak": 9,
+  "activeDays": 55,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_19",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 11,
+  "gainDays": 7
+ },
+ "ID-020": {
+  "status": "ok",
+  "solved": {
+   "easy": 29,
+   "medium": 35,
+   "hard": 9,
+   "total": 73
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2286698,
+  "avatar": null,
+  "streak": 9,
+  "activeDays": 16,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_20",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 21,
+  "gainDays": 7
+ },
+ "ID-021": {
+  "status": "ok",
+  "solved": {
+   "easy": 11,
+   "medium": 10,
+   "hard": 2,
+   "total": 23
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1030224,
+  "avatar": null,
+  "streak": 9,
+  "activeDays": 38,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_21",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 2,
+  "gainDays": 7
+ },
+ "ID-022": {
+  "status": "not_found",
+  "fetchedAt": "2026-12-01T06:44:44.250Z"
+ },
+ "ID-023": {
+  "status": "ok",
+  "solved": {
+   "easy": 49,
+   "medium": 27,
+   "hard": 3,
+   "total": 79
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 606883,
+  "avatar": null,
+  "streak": 11,
+  "activeDays": 94,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_23",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 23,
+  "gainDays": 7
+ },
+ "ID-024": {
+  "status": "ok",
+  "solved": {
+   "easy": 19,
+   "medium": 14,
+   "hard": 4,
+   "total": 37
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2713098,
+  "avatar": null,
+  "streak": 6,
+  "activeDays": 32,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_24",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 13,
+  "gainDays": 7
+ },
+ "ID-025": {
+  "status": "ok",
+  "solved": {
+   "easy": 0,
+   "medium": 0,
+   "hard": 0,
+   "total": 0
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 3041731,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 0,
+  "contest": null,
+  "recent": [],
+  "username": "student_25",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 0,
+  "gainDays": 7
+ },
+ "ID-027": {
+  "status": "ok",
+  "solved": {
+   "easy": 131,
+   "medium": 116,
+   "hard": 10,
+   "total": 257
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2197652,
+  "avatar": null,
+  "streak": 14,
+  "activeDays": 104,
+  "contest": {
+   "rating": 1603,
+   "attended": 7
+  },
+  "recent": [
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_27",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 24,
+  "gainDays": 7
+ },
+ "ID-028": {
+  "status": "ok",
+  "solved": {
+   "easy": 37,
+   "medium": 39,
+   "hard": 1,
+   "total": 77
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1185146,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 33,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_28",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 4,
+  "gainDays": 7
+ },
+ "ID-029": {
+  "status": "ok",
+  "solved": {
+   "easy": 57,
+   "medium": 67,
+   "hard": 12,
+   "total": 136
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2392540,
+  "avatar": null,
+  "streak": 10,
+  "activeDays": 110,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_29",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 16,
+  "gainDays": 7
+ },
+ "ID-030": {
+  "status": "ok",
+  "solved": {
+   "easy": 84,
+   "medium": 46,
+   "hard": 16,
+   "total": 146
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 3147690,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 38,
+  "contest": {
+   "rating": 1458,
+   "attended": 6
+  },
+  "recent": [
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_30",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 12,
+  "gainDays": 7
+ },
+ "ID-031": {
+  "status": "ok",
+  "solved": {
+   "easy": 0,
+   "medium": 0,
+   "hard": 0,
+   "total": 0
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 1346895,
+  "avatar": null,
+  "streak": 0,
+  "activeDays": 0,
+  "contest": null,
+  "recent": [],
+  "username": "student_31",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 0,
+  "gainDays": 7
+ },
+ "ID-032": {
+  "status": "ok",
+  "solved": {
+   "easy": 91,
+   "medium": 117,
+   "hard": 2,
+   "total": 210
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 778232,
+  "avatar": null,
+  "streak": 12,
+  "activeDays": 58,
+  "contest": {
+   "rating": 1847,
+   "attended": 5
+  },
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_32",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 4,
+  "gainDays": 7
+ },
+ "ID-033": {
+  "status": "not_found",
+  "fetchedAt": "2026-12-01T06:44:44.250Z"
+ },
+ "ID-034": {
+  "status": "ok",
+  "solved": {
+   "easy": 104,
+   "medium": 144,
+   "hard": 1,
+   "total": 249
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 2733999,
+  "avatar": null,
+  "streak": 7,
+  "activeDays": 47,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_34",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 12,
+  "gainDays": 7
+ },
+ "ID-035": {
+  "status": "ok",
+  "solved": {
+   "easy": 93,
+   "medium": 60,
+   "hard": 17,
+   "total": 170
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 3116993,
+  "avatar": null,
+  "streak": 8,
+  "activeDays": 39,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_35",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 2,
+  "gainDays": 7
+ },
+ "ID-036": {
+  "status": "ok",
+  "solved": {
+   "easy": 20,
+   "medium": 14,
+   "hard": 1,
+   "total": 35
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 369113,
+  "avatar": null,
+  "streak": 2,
+  "activeDays": 90,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Two Sum",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_36",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 22,
+  "gainDays": 7
+ },
+ "ID-037": {
+  "status": "ok",
+  "solved": {
+   "easy": 19,
+   "medium": 14,
+   "hard": 0,
+   "total": 33
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 730720,
+  "avatar": null,
+  "streak": 9,
+  "activeDays": 67,
+  "contest": null,
+  "recent": [
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Coin Change",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_37",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 4,
+  "gainDays": 7
+ },
+ "ID-038": {
+  "status": "ok",
+  "solved": {
+   "easy": 4,
+   "medium": 4,
+   "hard": 0,
+   "total": 8
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 850319,
+  "avatar": null,
+  "streak": 5,
+  "activeDays": 110,
+  "contest": null,
+  "recent": [
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Climbing Stairs",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_38",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 0,
+  "gainDays": 7
+ },
+ "ID-040": {
+  "status": "ok",
+  "solved": {
+   "easy": 96,
+   "medium": 123,
+   "hard": 4,
+   "total": 223
+  },
+  "totals": {
+   "easy": 979,
+   "medium": 2154,
+   "hard": 995,
+   "total": 4128
+  },
+  "ranking": 687029,
+  "avatar": null,
+  "streak": 6,
+  "activeDays": 66,
+  "contest": {
+   "rating": 1817,
+   "attended": 12
+  },
+  "recent": [
+   {
+    "title": "Valid Parentheses",
+    "slug": "placeholder",
+    "ts": 1796107484
+   },
+   {
+    "title": "LRU Cache",
+    "slug": "placeholder",
+    "ts": 1796021084
+   },
+   {
+    "title": "Word Break",
+    "slug": "placeholder",
+    "ts": 1795934684
+   },
+   {
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "placeholder",
+    "ts": 1795848284
+   },
+   {
+    "title": "Merge Intervals",
+    "slug": "placeholder",
+    "ts": 1795761884
+   }
+  ],
+  "username": "student_40",
+  "fetchedAt": "2026-12-01T06:44:44.250Z",
+  "gain": 24,
+  "gainDays": 7
+ }
+}
